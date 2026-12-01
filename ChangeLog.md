@@ -1,4 +1,12 @@
 #ioc2rpz.gui change log
+## 2.3.3 2026-10-22
+
+### Security
+
+- Upgraded `follow-redirects` 1.16.1 → 1.16.3 (via axios). The `axios` range (`^1.20.0`)
+already allowed it, so only the lockfile changed. `follow-redirects` is used by axios's
+Node.js HTTP adapter and does not ship in the browser bundle
+
 ## 2.3.2 2026-10-21
 
 ### Security
